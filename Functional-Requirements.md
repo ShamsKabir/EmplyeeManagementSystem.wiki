@@ -1,6 +1,4 @@
 
-# Employee Management System – Functional Requirements
-
 ## Employee Management
 - **FR-01:** Admin can insert new employee records.
 - **FR-02:** Admin can delete existing employee records.
