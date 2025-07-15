@@ -1,5 +1,3 @@
-# Employee Management System – Non-Functional Requirements
-
 ## Performance
 - **NFR-01:** The system should respond to user actions within 2 seconds for all menu operations.
 - **NFR-02:** File operations (read/write) should complete within 3 seconds for up to 1000 employee records.
